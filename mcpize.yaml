@@ -1,0 +1,11 @@
+name: mcp-saas-metrics
+version: 1.0.0
+description: Pure computation MCP server for accurate SaaS metrics (LTV, CAC, runway, magic number, health score) so AI agents never hallucinate financial numbers for entrepreneurs.
+runtime: node
+startCommand:
+  type: http
+  command: node dist/index.js
+configSchema:
+  source: code
+secrets: []
+# No secrets needed — pure computation
